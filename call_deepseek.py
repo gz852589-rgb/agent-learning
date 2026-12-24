@@ -16,7 +16,7 @@ client = OpenAI(api_key=API_KEY, base_url=BASE_URL)
 resp = client.chat.completions.create(
     model=MODEL,
     messages=[
-        {"role": "system", "content": "你是工程助手，回答不超过三句话。"},
+        {"role": "system", "content": "你是资深工程助手，用词专业，回答不超过三句话。"},
         {"role": "user", "content": "用一句话说明什么是混凝土坍落度。"},
     ],
     temperature=0.3,
