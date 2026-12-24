@@ -1,0 +1,11 @@
+# 密钥与本地配置，永远不上传
+密钥.txt
+key.txt
+.env
+
+# Python 运行时缓存
+__pycache__/
+*.pyc
+
+# 日志
+*.log
